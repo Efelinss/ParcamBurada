@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ParçamBurada - Örnek</title>
+  <link rel="stylesheet" href="anasayfa.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Top contact removed (moved into header center) -->
+
+  <!-- Header: logo + search -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo-col">
+        <a href="/" class="logo-link" aria-label="Anasayfa">
+          <img src="logo.png" alt="Site logosu" class="logo-img" height="48">
+        </a>
+      </div>
+
+      <div class="center-col">
+        <div class="top-contact-inline">
+          <span class="phone">0123 456 78 90</span>
+          <span class="sep">•</span>
+          <span class="email">eposta@email.com</span>
+        </div>
+
+        <div class="search-col">
+          <form class="search-form" action="/arama" method="get" role="search">
+            <input class="search-input" name="q" type="search" placeholder="şase no, parça, oem numara veya marka ara" aria-label="Arama">
+            <button class="search-btn" type="submit" aria-label="Ara">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+                <path d="M21 21l-4.35-4.35" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="10.5" cy="10.5" r="6.5" stroke="#fff" stroke-width="2" />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="right-col">
+        <div class="user-actions">
+          <a class="login-link" href="#"><span class="login-main">Giriş Yap</span><span class="login-sub">veya üye ol</span></a>
+          <a class="cart-link" href="#"><span class="cart-label">Sepet:</span><span class="cart-count">0</span><span class="cart-price">0,00 TL</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAV with compact left categories panel and right subpanels -->
+  <nav class="site-nav" aria-label="Ana navigasyon">
+    <div class="nav-inner">
+      <button class="nav-categories-btn" aria-haspopup="true" aria-expanded="false">
+        <span class="icon-menu" aria-hidden="true">☰</span>
+        <span class="nav-text">Kategoriler</span>
+      </button>
+
+      <ul class="nav-list" role="menubar" aria-label="Ana menü">
+        <li class="nav-item" role="none"><a role="menuitem" href="#" class="nav-link">Şaseden Parça Bul</a></li>
+        <li class="nav-item" role="none"><a role="menuitem" href="#" class="nav-link">Araçtan Yedek Parça Bul</a></li>
+        <li class="nav-item" role="none"><a role="menuitem" href="#" class="nav-link">Bakım Robotu</a></li>
+      </ul>
+    </div>
+
+    <!-- Mega panel: positioned under the nav, left column aligned to the categories button -->
+    <div class="mega-panel" id="mega-categories" aria-hidden="true">
+      <div class="mega-inner">
+        <div class="categories-list">
+          <ul>
+            <li class="cat-item" data-panel="p-kaporta"><span class="cat-icon">🚗</span><button class="cat-link">Kaporta/Trim</button><span class="chev">›</span></li>
+            <li class="cat-item" data-panel="p-motor"><span class="cat-icon">🔧</span><button class="cat-link">Motor</button><span class="chev">›</span></li>
+            <li class="cat-item" data-panel="p-elektrik"><span class="cat-icon">🔌</span><button class="cat-link">Elektrik</button><span class="chev">›</span></li>
+            <li class="cat-item" data-panel="p-suspansiyon"><span class="cat-icon">🛞</span><button class="cat-link">Süspansiyon</button><span class="chev">›</span></li>
+            <li class="cat-item" data-panel="p-filtre"><span class="cat-icon">🧰</span><button class="cat-link">Filtreler</button><span class="chev">›</span></li>
+            <li class="cat-item" data-panel="p-fren"><span class="cat-icon">🛑</span><button class="cat-link">Fren Sistemi</button><span class="chev">›</span></li>
+            <li class="cat-item" data-panel="p-sanziman"><span class="cat-icon">⚙️</span><button class="cat-link">Şanzıman</button><span class="chev">›</span></li>
+            <li class="cat-item" data-panel="p-yag"><span class="cat-icon">🛢️</span><button class="cat-link">Yağlar</button><span class="chev">›</span></li>
+            <li class="cat-item" data-panel="p-egzoz"><span class="cat-icon">🔊</span><button class="cat-link">Egzoz</button><span class="chev">›</span></li>
+            <li class="cat-item" data-panel="p-diferansiyel"><span class="cat-icon">🔩</span><button class="cat-link">Diferansiyel</button><span class="chev">›</span></li>
+            <li class="cat-item" data-panel="p-oto"><span class="cat-icon">🧴</span><button class="cat-link">Oto Bakım Ürünleri</button><span class="chev">›</span></li>
+          </ul>
+        </div>
+
+        <div class="subpanels">
+          <div class="subpanel" id="p-kaporta" aria-hidden="true">
+            <h4>Tüm Kaporta &amp; Trim</h4>
+            <div class="cols">
+              <ul>
+                <li><a href="/kaporta-trim">Kaporta &amp; Trim Anasayfa</a></li>
+                <li><a href="#">Ayna (Yan Ayna)</a></li>
+                <li><a href="#">Ayna Camı</a></li>
+                <li><a href="#">İç Dikiz Aynası</a></li>
+                <li><a href="#">Kapı Kolu</a></li>
+                <li><a href="#">Kapı Kilidi</a></li>
+                <li><a href="#">Kapı Döşeme</a></li>
+                <li><a href="#">Kapı Fitili</a></li>
+                <li><a href="#">Kapı Karşılığı</a></li>
+                <li><a href="#">Çamurluk</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">Ön Tampon</a></li>
+                <li><a href="#">Arka Tampon</a></li>
+                <li><a href="#">Tampon Parçaları</a></li>
+                <li><a href="#">Panjur &amp; Panjur Parçaları</a></li>
+                <li><a href="#">Marşpiyel &amp; Eşik</a></li>
+                <li><a href="#">Kaput &amp; Kaput Parçaları</a></li>
+                <li><a href="#">Kaput Amortisörü</a></li>
+                <li><a href="#">Bagaj Kaputu &amp; Parçaları</a></li>
+                <li><a href="#">Bagaj Amortisörü</a></li>
+                <li><a href="#">Bagaj Kapak Kilidi</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">Tavan Parçaları</a></li>
+                <li><a href="#">Güneşlik</a></li>
+                <li><a href="#">Tavan Çıtası</a></li>
+                <li><a href="#">Torpido &amp; Torpido Kapağı</a></li>
+                <li><a href="#">Döşeme Klipsleri</a></li>
+                <li><a href="#">Panel &amp; Kaplama Parçaları</a></li>
+                <li><a href="#">Stepne &amp; Aksesuarlar</a></li>
+                <li><a href="#">Koltuk &amp; Koltuk Parçaları</a></li>
+                <li><a href="#">Koltuk Kızağı</a></li>
+                <li><a href="#">Aksesuar Montaj Parçaları</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="subpanel" id="p-motor" aria-hidden="true">
+            <h4>Motor</h4>
+            <div class="cols">
+              <ul>
+                <li><a href="/motor">Motor Anasayfa</a></li>
+                <li><a href="#">Motor Blok &amp; Silindir</a></li>
+                <li><a href="#">Piston &amp; Segman</a></li>
+                <li><a href="#">Krank Mili</a></li>
+                <li><a href="#">Eksantrik Mili</a></li>
+                <li><a href="#">Subap &amp; Subap Mekanizması</a></li>
+                <li><a href="#">Silindir Kapak Takımı</a></li>
+                <li><a href="#">Conta Setleri</a></li>
+                <li><a href="#">Triger / Triger Seti</a></li>
+                <li><a href="#">Triger Gergi &amp; Kayış</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">Enjektör &amp; Yakıt Sistemi</a></li>
+                <li><a href="#">Yakıt Pompası</a></li>
+                <li><a href="#">Bujiler &amp; Ateşleme</a></li>
+                <li><a href="#">Turbo &amp; Turbo Parçaları</a></li>
+                <li><a href="#">Soğutma Parçaları (Radyatör)</a></li>
+                <li><a href="#">Su Pompası</a></li>
+                <li><a href="#">Termostat</a></li>
+                <li><a href="#">Yağ Pompası &amp; Filtre</a></li>
+                <li><a href="#">Motor Elektroniği (Sensörler)</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">Yakıt Enjeksiyon Parçaları</a></li>
+                <li><a href="#">Emme &amp; Egzoz Manifold</a></li>
+                <li><a href="#">Volan &amp; Debriyaj Donanımı</a></li>
+                <li><a href="#">Motor Yatakları &amp; Takoz</a></li>
+                <li><a href="#">Soğutma Hortumları &amp; Bağlantılar</a></li>
+                <li><a href="#">Sensör &amp; Aktüatörler</a></li>
+                <li><a href="#">Motor Kapakları &amp; Kapağı Aksesuarları</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="subpanel" id="p-elektrik" aria-hidden="true">
+            <h4>Oto Elektrik &amp; Aydınlatma</h4>
+            <div class="cols">
+              <ul>
+                <li><a href="#">Akü</a></li>
+                <li><a href="#">Akü Kutup Başları</a></li>
+                <li><a href="#">Alternatör</a></li>
+                <li><a href="#">Marş Motoru</a></li>
+                <li><a href="#">Şarj Sistemi Parçaları</a></li>
+                <li><a href="#">Kontaktör &amp; Röle</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">Farlar &amp; Far Ampulleri</a></li>
+                <li><a href="#">Sinyal/Stop/Plaka Lambası</a></li>
+                <li><a href="#">Aydınlatma Aksesuarları</a></li>
+                <li><a href="#">Sinyal &amp; Düğme Parçaları</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">Sigorta &amp; Sigorta Kutusu</a></li>
+                <li><a href="#">Ateşleme Bobini &amp; Buji Kabloları</a></li>
+                <li><a href="#">Sensörler (MAP, O2, TPS vb.)</a></li>
+                <li><a href="#">Kablolar &amp; Tesisat</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="subpanel" id="p-suspansiyon" aria-hidden="true">
+            <h4>Süspansiyon &amp; Direksiyon</h4>
+            <div class="cols">
+              <ul>
+                <li><a href="#">Amortisör</a></li>
+                <li><a href="#">Helezon Yay</a></li>
+                <li><a href="#">Salıncak (Alt Salıncak)</a></li>
+                <li><a href="#">Viraj Kolu</a></li>
+                <li><a href="#">Rotil / Rot Başı</a></li>
+                <li><a href="#">Burçlar</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">Direksiyon Kutusu &amp; Mafsal</a></li>
+                <li><a href="#">Direksiyon Pompası</a></li>
+                <li><a href="#">Direksiyon Dişlisi</a></li>
+                <li><a href="#">Kaplin &amp; Bağlantı Parçaları</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">Ön/Arka Dingil Parçaları</a></li>
+                <li><a href="#">Z Rot / Denge Çubuğu Parçaları</a></li>
+                <li><a href="#">Tekerlek Yatakları &amp; Rulman</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="subpanel" id="p-filtre" aria-hidden="true">
+            <h4>Filtreler</h4>
+            <div class="cols">
+              <ul>
+                <li><a href="#">Hava Filtresi</a></li>
+                <li><a href="#">Yağ Filtresi</a></li>
+                <li><a href="#">Yakıt (Mazot) Filtresi</a></li>
+                <li><a href="#">Kabin (Polen) Filtresi</a></li>
+                <li><a href="#">ATF / Şanzıman Filtresi</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">Filtre Kiti</a></li>
+                <li><a href="#">Sport &amp; Performans Filtreler</a></li>
+                <li><a href="#">Filtre Yedek Parçaları</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="subpanel" id="p-fren" aria-hidden="true">
+            <h4>Fren Sistemi</h4>
+            <div class="cols">
+              <ul>
+                <li><a href="#">Fren Balatası (Ön/Arka)</a></li>
+                <li><a href="#">Fren Disk</a></li>
+                <li><a href="#">Fren Kaliperi</a></li>
+                <li><a href="#">Fren Hortumu</a></li>
+                <li><a href="#">Fren Hidroliği (Fren Yağı)</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">Fren Vakum / Vakum Hortumu</a></li>
+                <li><a href="#">ABS Sensörü &amp; Modül</a></li>
+                <li><a href="#">Elle Fren (El Fren) Parçaları</a></li>
+                <li><a href="#">Fren Tamir Takımları</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="subpanel" id="p-sanziman" aria-hidden="true">
+            <h4>Şanzıman &amp; Aktarma</h4>
+            <div class="cols">
+              <ul>
+                <li><a href="#">Vites Kutusu</a></li>
+                <li><a href="#">Şanzıman Yağı</a></li>
+                <li><a href="#">Debriyaj Seti &amp; Balata</a></li>
+                <li><a href="#">Volan &amp; Volan Dişlisi</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">Kavrama Parçaları</a></li>
+                <li><a href="#">Mili &amp; Aks Parçaları</a></li>
+                <li><a href="#">Dişli Setleri &amp; Senkronize</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="subpanel" id="p-yag" aria-hidden="true">
+            <h4>Yağlar &amp; Sıvılar</h4>
+            <div class="cols">
+              <ul>
+                <li><a href="#">Motor Yağı (Mineral / Sentetik)</a></li>
+                <li><a href="#">Şanzıman Yağı</a></li>
+                <li><a href="#">Diferansiyel Yağı</a></li>
+                <li><a href="#">Fren Hidroliği</a></li>
+                <li><a href="#">Direksiyon Yağı</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">Soğutma Suyu &amp; Antifriz</a></li>
+                <li><a href="#">Cam Suyu</a></li>
+                <li><a href="#">Katkı &amp; Aditifler</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="subpanel" id="p-egzoz" aria-hidden="true">
+            <h4>Egzoz &amp; Atık Gaz</h4>
+            <div class="cols">
+              <ul>
+                <li><a href="#">Susturucu / Susturucu Parçaları</a></li>
+                <li><a href="#">Egzoz Borusu</a></li>
+                <li><a href="#">Katalizör</a></li>
+                <li><a href="#">Egzoz Takozu</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">Manifold</a></li>
+                <li><a href="#">Boru Bağlantıları &amp; Kelepçeler</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="subpanel" id="p-diferansiyel" aria-hidden="true">
+            <h4>Diferansiyel &amp; Aks</h4>
+            <div class="cols">
+              <ul>
+                <li><a href="#">Diferansiyel Yağı</a></li>
+                <li><a href="#">Diferansiyel Parçaları</a></li>
+                <li><a href="#">Aks Mili &amp; Yatak</a></li>
+                <li><a href="#">Mahruti &amp; Dişli Parçaları</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">Dişli Setleri</a></li>
+                <li><a href="#">Diferansiyel Takım Parçaları</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="subpanel" id="p-oto" aria-hidden="true">
+            <h4>Oto Bakım &amp; Aksesuar</h4>
+            <div class="cols">
+              <ul>
+                <li><a href="#">Temizlik &amp; Bakım Ürünleri</a></li>
+                <li><a href="#">Pasta &amp; Cila</a></li>
+                <li><a href="#">Cam &amp; İç Temizlik</a></li>
+                <li><a href="#">Aksesuarlar (Koltuk, Döşeme vb.)</a></li>
+              </ul>
+              <ul>
+                <li><a href="#">Yağ Katkıları &amp; Aditifler</a></li>
+                <li><a href="#">Kelepçe &amp; Montaj Malzemeleri</a></li>
+                <li><a href="#">Lastik &amp; Jant Aksesuarları</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <h1>Test</h1>
+    <!-- filler content to increase page length for scroll testing -->
+    <section style="padding:40px 18px; max-width:1180px; margin:0 auto;">
+      <h2>İçerik alanı - test için uzun sayfa</h2>
+      <p>Bu bölüm sayfanın uzunluğunu arttırmak için eklendi.</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi.</p>
+      <p>Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa.</p>
+      <p>Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu ad litora torquent per conubia nostra.</p>
+      <p style="height:800px"></p>
+    </section>
+  </main>
+
+    <script>
+  (function(){
+  const nav = document.querySelector('.site-nav');
+  const catBtn = document.querySelector('.nav-categories-btn');
+  const mega = document.getElementById('mega-categories');
+  const catItems = Array.from(document.querySelectorAll('.cat-item'));
+  const subpanels = Array.from(document.querySelectorAll('.subpanel'));
+  // store original parent so we can move the mega panel into <body> on open and restore on close
+  let _origParent = null;
+  let _origNext = null;
+  // requestAnimationFrame id for throttling position updates
+  let _rafId = null;
+
+    // Compute and apply panel position so it always sits under the categories button.
+    // If there's not enough space below, try opening above the button. Throttled via rAF when called from scroll/resize.
+    function positionMega(){
+      const btnRect = catBtn.getBoundingClientRect();
+      const viewportH = window.innerHeight || document.documentElement.clientHeight;
+      const viewportW = window.innerWidth || document.documentElement.clientWidth;
+
+      // Measure panel size even if closed: temporarily show hidden to measure
+      const prevDisplay = mega.style.display;
+      const prevVisibility = mega.style.visibility;
+      mega.style.display = 'block';
+      mega.style.visibility = 'hidden';
+      const panelH = mega.offsetHeight || 420;
+      const panelW = mega.offsetWidth || 320;
+      mega.style.display = prevDisplay;
+      mega.style.visibility = prevVisibility;
+
+      const margin = 12;
+      // Prefer placing below the button
+      let top = Math.round(btnRect.bottom);
+      // If panel would overflow bottom, try placing above the button
+      if(top + panelH > viewportH - margin){
+        const aboveTop = Math.round(btnRect.top - panelH);
+        if(aboveTop > margin) top = aboveTop; // open upward if space
+        else top = Math.max(margin, viewportH - panelH - margin); // otherwise clamp inside viewport
+      }
+
+      let left = Math.round(btnRect.left);
+      // clamp horizontally
+      if(left + panelW > viewportW - margin) left = Math.max(margin, viewportW - panelW - margin);
+      if(left < margin) left = margin;
+
+      mega.style.left = left + 'px';
+      mega.style.top = top + 'px';
+    }
+
+    function openMega(){
+      // Move mega panel to document.body to avoid parent clipping/transform issues (Edge stability)
+      if(!mega.dataset.moved){
+        _origParent = mega.parentNode;
+        _origNext = mega.nextSibling;
+        document.body.appendChild(mega);
+        mega.dataset.moved = 'true';
+      }
+      // force fixed positioning via a dedicated class (helps across browsers)
+      mega.classList.add('force-fixed');
+  // Position immediately and enable following behavior
+  positionMega();
+  // Ensure no subpanel is auto-opened on initial open; hide right panel until user selects/hovers a category
+  subpanels.forEach(s => s.classList.remove('active'));
+  mega.classList.remove('show-subpanels');
+      // schedule continuous updates while open
+      if(!_rafId){
+        _rafId = null;
+      }
+      mega.classList.add('open');
+      mega.setAttribute('aria-hidden','false');
+      catBtn.classList.add('active');
+      catBtn.setAttribute('aria-expanded','true');
+    }
+
+    function closeMega(){
+      mega.classList.remove('open');
+      mega.setAttribute('aria-hidden','true');
+      catBtn.classList.remove('active');
+      catBtn.setAttribute('aria-expanded','false');
+      // hide subpanels and clear anchored flag
+      subpanels.forEach(s => s.classList.remove('active'));
+      catItems.forEach(ci => ci.classList.remove('active'));
+  // cancel any scheduled rAF
+  if(_rafId){ cancelAnimationFrame(_rafId); _rafId = null; }
+      // remove forced fixed class
+      mega.classList.remove('force-fixed');
+      // if we moved the mega panel into body, restore it to its original place
+      if(mega.dataset.moved){
+        try{
+          if(_origParent){
+            if(_origNext && _origNext.parentNode === _origParent) _origParent.insertBefore(mega, _origNext);
+            else _origParent.appendChild(mega);
+          }
+        }catch(e){ /* ignore restore errors */ }
+        delete mega.dataset.moved;
+        _origParent = null;
+        _origNext = null;
+      }
+    }
+
+  // open/close only when hovering button or the panel (prevents whole orange bar from opening)
+  let closeTimer = null;
+  // when open, ignore transient mouseleave caused by scrolling (wheel) — debounce
+  let scrollLock = false;
+  let scrollLockTimer = null;
+
+  // mark scroll/touch activity so we don't close/reopen the panel while the user is scrolling
+  function engageScrollLock(){
+    scrollLock = true;
+    clearTimeout(scrollLockTimer);
+    scrollLockTimer = setTimeout(()=>{ scrollLock = false; }, 220);
+  }
+  window.addEventListener('wheel', function(e){ if(mega.classList.contains('open')){ engageScrollLock(); } }, { passive: true });
+  window.addEventListener('touchmove', function(e){ if(mega.classList.contains('open')){ engageScrollLock(); } }, { passive: true });
+
+  // Throttled position updater: while open, keep panel under the button (updates on scroll/resize via rAF)
+  function schedulePosition(){
+    if(_rafId) return;
+    _rafId = requestAnimationFrame(function(){
+      if(mega.classList.contains('open')) positionMega();
+      _rafId = null;
+    });
+  }
+  window.addEventListener('scroll', function(){ if(mega.classList.contains('open')){ engageScrollLock(); schedulePosition(); } }, { passive: true });
+  window.addEventListener('resize', function(){ if(mega.classList.contains('open')) schedulePosition(); });
+
+  catBtn.addEventListener('mouseenter', function(){
+    // don't attempt to re-open/position if already open
+    if(mega.classList.contains('open')){ clearTimeout(closeTimer); return; }
+    clearTimeout(closeTimer);
+    openMega();
+  });
+
+  catBtn.addEventListener('mouseleave', function(){
+    clearTimeout(closeTimer);
+    // avoid closing while user scrolls
+    if(scrollLock) return;
+    closeTimer = setTimeout(closeMega, 260);
+  });
+
+  mega.addEventListener('mouseenter', function(){ clearTimeout(closeTimer); });
+  mega.addEventListener('mouseleave', function(){
+    clearTimeout(closeTimer);
+    if(scrollLock) return;
+    closeTimer = setTimeout(closeMega, 260);
+  });
+
+    // subpanel activation
+    function showPanel(id){
+      // activate the requested subpanel and mark the left item
+      subpanels.forEach(s => s.classList.toggle('active', s.id === id));
+      subpanels.forEach(s => s.setAttribute('aria-hidden', s.id === id ? 'false' : 'true'));
+      catItems.forEach(ci => ci.classList.toggle('active', ci.dataset.panel === id));
+      // ensure the right area is visible when a panel is active
+      const anyActive = subpanels.some(s => s.classList.contains('active'));
+      if(anyActive) mega.classList.add('show-subpanels'); else mega.classList.remove('show-subpanels');
+    }
+    catItems.forEach(ci => {
+      ci.addEventListener('mouseenter', function(){ showPanel(this.dataset.panel); });
+      ci.addEventListener('focus', function(){ showPanel(this.dataset.panel); });
+      const btn = ci.querySelector('.cat-link');
+      if(btn) btn.addEventListener('click', function(e){ e.preventDefault(); showPanel(ci.dataset.panel); });
+    });
+
+  // Escape to close and outside click (ignore clicks inside the mega panel)
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeMega(); });
+  document.addEventListener('click', function(e){ if(!nav.contains(e.target) && !mega.contains(e.target)) closeMega(); });
+
+  // (position updates on scroll/resize are handled by the throttled scheduler)
+
+  // Touch: toggle on button
+    let isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+    if(isTouch){
+      catBtn.addEventListener('click', function(e){ e.preventDefault(); mega.classList.contains('open') ? closeMega() : openMega(); });
+    }
+  })();
+  </script>
+</body>
+</html>

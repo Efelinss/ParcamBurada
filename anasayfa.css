@@ -1,0 +1,220 @@
+/* Nav base */
+.site-nav { background:#f57b20; box-shadow: 0 2px 0 rgba(0,0,0,0.06); position:relative; z-index:999; }
+.nav-inner {
+  max-width:1180px;
+  margin:0 auto;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:8px 20px;
+  box-sizing:border-box;
+  position:relative;
+}
+
+/* Kategoriler butonu (soldaki koyu/dolu kutu gibi görünür) */
+.nav-categories-btn {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:10px 16px;
+  background:#ff6a00; /* warm orange, closer to reference */
+  color:#fff;
+  border:0;
+  border-radius:4px;
+  cursor:pointer;
+  font-weight:700;
+  box-shadow: 0 2px 0 rgba(0,0,0,0.06);
+}
+
+/* Menü öğeleri */
+.nav-list { list-style:none; display:flex; gap:8px; margin:0; padding:0; align-items:center; }
+.nav-item {} 
+.nav-link {
+  display:inline-block;
+  padding:10px 14px;
+  color:#fff;
+  text-decoration:none;
+  font-weight:600;
+  font-size:15px;
+  letter-spacing:0.1px;
+}
+.nav-link:hover, .nav-link:focus { background: rgba(255,255,255,0.06); border-radius:2px; }
+
+/* aktif görünüm */
+.nav-categories-btn.active { background:#e05a00; box-shadow: inset 0 -4px rgba(0,0,0,0.12); }
+
+/* reset body */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Global font and smoothing */
+html, body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; }
+
+/* small hover transitions for buttons and links */
+.nav-categories-btn, .nav-link, .search-btn { transition: background-color .15s ease, transform .08s ease; }
+.nav-categories-btn:hover { transform: translateY(-1px); }
+.nav-link:hover { transform: translateY(-1px); }
+.nav-link:active, .nav-categories-btn:active { transform: translateY(0); }
+
+.site-header { background: #fff; border-bottom: 1px solid rgba(0,0,0,0.06); }
+.header-inner { max-width:1180px; margin:0 auto; display:grid; grid-template-columns: 260px 1fr 220px; gap:18px; align-items:center; padding:18px 20px; box-sizing:border-box; }
+.logo-col { display:flex; align-items:center; gap:12px; }
+.logo-link { display:flex; align-items:center; gap:12px; text-decoration:none; }
+.logo-img { display:block; }
+.logo-text strong { color:#ff6a00; font-size:32px; line-height:1; display:block; }
+.logo-sub { font-size:12px; color:#888; margin-top:2px; }
+.center-col { display:flex; flex-direction:column; gap:6px; }
+.top-contact-inline { color:#666; font-weight:600; font-size:13px; }
+.search-col { display:block; }
+
+/* Login & cart layout fixes */
+.user-actions { display:flex; gap:18px; align-items:center; }
+.login-link { display:flex; flex-direction:column; align-items:flex-end; text-decoration:none; }
+.login-main { color:#ff6a00; font-weight:700; font-size:14px; line-height:1; }
+.login-sub { font-weight:400; color:#666; font-size:12px; }
+.cart-link { display:flex; align-items:center; gap:8px; text-decoration:none; color:inherit; }
+.cart-label { display:inline-block; font-weight:600; }
+.cart-count { background:#ff6a00; color:#fff; border-radius:50%; padding:3px 7px; margin:0 6px; font-size:12px; }
+.cart-price { font-weight:700; }
+
+.search-form {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 760px;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.04);
+  border: 1px solid #e6e6e6;
+  overflow: hidden;
+  height:48px;
+}
+
+.search-input {
+  flex: 1;
+  border: 0;
+  padding: 12px 16px;
+  font-size: 15px;
+  outline: none;
+  color: #333;
+  height:100%;
+}
+
+.search-input::placeholder {
+    color: #9a9a9a;
+}
+
+.search-btn {
+  background-color: #f57b20;
+  border: 0;
+  color: #fff;
+  padding: 0 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  height:100%;
+  min-width:56px;
+}
+
+.right-col { display:flex; justify-content:flex-end; }
+.user-actions { display:flex; gap:18px; align-items:center; }
+.login-link { color:#ff6a00; font-weight:700; text-decoration:none; font-size:14px; display:inline-block; text-align:right; }
+.login-sub { font-weight:400; color:#666; font-size:12px; display:block; }
+.cart-link { color:#333; text-decoration:none; font-weight:700; }
+.cart-count { background:#ff6a00; color:#fff; border-radius:50%; padding:3px 7px; margin:0 6px; font-size:12px; }
+
+.search-btn svg { display:block; stroke:#fff; }
+@media (max-width:760px) {
+  .search-form { max-width: 100%; border-radius:3px; }
+  .search-input { padding:10px 12px; font-size:14px; }
+}
+
+.contact-left{
+  font-weight:700;
+  font-size:14px;
+  color:#333;
+}
+
+/* cat link is a button visually - make it look like plain text */
+.cat-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+  color: #222;
+  text-align: left;
+}
+
+/* Subpanel columns */
+.subpanels { min-width: 420px; }
+.subpanel { display: none; }
+.subpanel.active { display: block; }
+.subpanel h4 { margin: 0 0 8px 0; font-size: 15px; color:#222; }
+.subpanel ul { list-style:none; margin:0; padding:0; }
+.subpanel li { padding:6px 0; }
+.subpanel a { color:#333; text-decoration:none; }
+
+@media (max-width:760px) {
+  .mega-panel { position:static; box-shadow:none; }
+  .mega-inner { flex-direction:column; padding:12px; }
+  .nav-inner { flex-wrap:wrap; }
+  .nav-list { order:2; width:100%; justify-content:flex-start; }
+  .nav-categories-btn { order:1; }
+}
+.mega-panel {
+  display: none;
+  position: fixed; /* stay fixed in viewport so scrolling page doesn't break it */
+  top: 80px; /* default, overwritten by JS on open */
+  left: 12px; /* default, overwritten by JS on open */
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.18);
+  z-index: 1500;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity .18s ease, transform .18s ease;
+  min-width: 320px;
+  max-width: calc(100% - 80px);
+}
+.mega-panel.open { display:block; pointer-events: auto; opacity:1; transform: translateY(0); }
+.mega-inner { display:flex; gap:0; align-items:flex-start; }
+.categories-list { width:180px; border-right:1px solid #f0f0f0; background:#fff; }
+.categories-list ul { list-style:none; margin:0; padding:4px 0; }
+.cat-item { display:flex; align-items:center; gap:8px; padding:8px 10px; cursor:pointer; position:relative; }
+.cat-item:hover, .cat-item.active { background:#fff7f1; }
+.cat-icon { width:18px; height:18px; display:inline-flex; align-items:center; justify-content:center; color:#ff6a00; font-size:12px; }
+.cat-link { background:none; border:0; padding:0; margin:0; font:inherit; text-align:left; cursor:pointer; color:#333; }
+.chev { margin-left:auto; color:#bdbdbd; font-size:0; width:12px; height:12px; display:inline-block; }
+.chev::before { content: ""; display:inline-block; width:14px; height:14px; background-repeat:no-repeat; background-position:center; background-size:12px 12px; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 6 10'><path d='M1 1l4 4-4 4' stroke='%23bdbdbd' fill='none' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>"); }
+.subpanels { display: none; }
+.mega-panel.show-subpanels .subpanels { display:block; min-width:320px; padding:10px; max-height:360px; overflow:auto; }
+.subpanel { display:none; }
+.subpanel.active { display:block; }
+.subpanel h4 { margin:0 0 10px 0; font-size:16px; color:#111; font-weight:700; }
+
+/* Make long lists flow into multiple columns (grid) so user doesn't need to scroll vertically */
+.subpanel .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.subpanel .cols ul { margin:0; padding:0; list-style:none; }
+.subpanel .cols ul li { padding:6px 0; }
+
+@media (max-width:1000px) {
+  .subpanel .cols { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width:700px) {
+  .subpanel .cols { grid-template-columns: 1fr; }
+}
+
+@media (max-width:760px) {
+  .mega-panel { position:static; box-shadow:none; transform:none; opacity:1; display:none; }
+  .mega-panel.open { display:block; }
+  .mega-inner { flex-direction:column; }
+  .categories-list { width:100%; border-right:0; }
+  .subpanels { min-width:100%; }
+  .nav-inner { flex-wrap:wrap; }
+}
+.mega-panel.force-fixed { position: fixed !important; will-change: left, top, transform; }
